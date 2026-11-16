@@ -9,6 +9,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="magic.css" />
     <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+    <script src="magic.js" defer></script>
   </head>
   <body>
 
@@ -74,7 +75,7 @@
             information session dates, and answers to any questions you have.
           </p>
 
-          <form action="https://httpbin.org/post" method="post" target="_blank">
+          <form id="info-form" action="https://httpbin.org/post" method="post" target="_blank">
 
             <div class="field">
               <label for="full-name">Full name</label>
@@ -113,6 +114,8 @@
             </div>
 
             <button type="submit">Send My Request</button>
+
+            <p id="form-message" class="form-message" aria-live="polite" hidden></p>
 
           </form>
         </div>

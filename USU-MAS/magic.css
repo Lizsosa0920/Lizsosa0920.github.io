@@ -84,11 +84,11 @@ nav a:hover {
 }
 
 nav a:active {
-  background-color: #4494DA;
+  background-color: #2A6FB0;
   color: #FFFFFF;
 }
 
-nav a:focus {
+a:focus {
   outline: 3px solid #4494DA;
   outline-offset: 2px;
 }
@@ -139,7 +139,7 @@ footer {
   position: absolute;
   top: 1.25em;
   right: 1.5em;
-  background-color: #4494DA;
+  background-color: #2A6FB0;
   color: #FFFFFF;
   font-size: .7em;
   font-weight: bold;
@@ -195,19 +195,19 @@ table {
   margin-top: 1em;
 }
 
-th,
-td {
-  padding: .75em 1em;
-  text-align: left;
-  border-bottom: 1px solid #DCE6F5;
-}
-
 caption {
   text-align: left;
   font-style: italic;
   font-size: .85em;
   color: #5A6878;
   padding-bottom: .75em;
+}
+
+th,
+td {
+  padding: .75em 1em;
+  text-align: left;
+  border-bottom: 1px solid #DCE6F5;
 }
 
 thead th {
@@ -296,10 +296,19 @@ button {
 }
 
 button:hover {
-  background-color: #4494DA;
+  background-color: #2A6FB0;
 }
 
 button:focus {
   outline: 3px solid #4494DA;
   outline-offset: 2px;
+}
+
+.form-message {
+  background-color: #F3F7FD;
+  border: 1px solid #DCE6F5;
+  border-radius: 8px;
+  padding: 1em 1.25em;
+  margin: 0;
+  color: #0F2439;
 }
