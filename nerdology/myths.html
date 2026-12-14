@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google Analytics (real ID added later) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-MYD28GZ8W1"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-MYD28GZ8W1');
+  </script>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Lizbeth Sosa">
+  <meta name="description" content="Test common beliefs about nerds and learning. Click each myth to reveal the fact behind it.">
+  <meta name="keywords" content="nerd myths, nerd stereotypes, learning myths, multitasking, growth mindset, nerd culture facts">
+  <title>Nerdology | Myth vs. Fact</title>
+
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">&lt;/&gt;</span> Nerdology
+      </a>
+      <p class="tagline">The study of nerds and why their habits work.</p>
+
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="habits.html">The Habits</a></li>
+          <li><a href="myths.html" class="active">Myth vs. Fact</a></li>
+          <li><a href="profiles.html">Nerd Profiles</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main>
+    <div class="container">
+
+      <section class="page-title">
+        <h1>Myth vs. Fact</h1>
+        <p>Think you know nerds? Read each myth, make your guess, then reveal the fact.</p>
+      </section>
+
+      <!-- Progress counter (updated by JavaScript) -->
+      <div class="myth-controls">
+        <p id="myth-counter">Facts revealed: 0 of 6</p>
+        <button type="button" id="reveal-all" class="btn">Reveal All</button>
+      </div>
+
+      <!-- Myth cards -->
+      <div class="myth-grid">
+
+        <div class="myth-card">
+          <p class="label myth-label">Myth</p>
+          <h2>Nerds are antisocial.</h2>
+          <button type="button" class="reveal-btn">Reveal the fact</button>
+          <div class="fact" hidden>
+            <p class="label fact-label">Fact</p>
+            <p>Nerd culture is built on community. Clubs, conventions, forums, and Discord servers exist because nerds love sharing what they know.</p>
+          </div>
+        </div>
+
+        <div class="myth-card">
+          <p class="label myth-label">Myth</p>
+          <h2>You are either born smart or you are not.</h2>
+          <button type="button" class="reveal-btn">Reveal the fact</button>
+          <div class="fact" hidden>
+            <p class="label fact-label">Fact</p>
+            <p>Skills grow with practice. Psychologist Carol Dweck calls this a "growth mindset": believing your abilities can improve with effort.</p>
+          </div>
+        </div>
+
+        <div class="myth-card">
+          <p class="label myth-label">Myth</p>
+          <h2>Multitasking makes you more productive.</h2>
+          <button type="button" class="reveal-btn">Reveal the fact</button>
+          <div class="fact" hidden>
+            <p class="label fact-label">Fact</p>
+            <p>Switching between tasks costs time and focus. Nerds get more done by going deep on one thing at a time.</p>
+          </div>
+        </div>
+
+        <div class="myth-card">
+          <p class="label myth-label">Myth</p>
+          <h2>Gaming is a waste of time.</h2>
+          <button type="button" class="reveal-btn">Reveal the fact</button>
+          <div class="fact" hidden>
+            <p class="label fact-label">Fact</p>
+            <p>Many games require planning, strategy, and teamwork. In moderation, they can be a fun way to practice problem-solving.</p>
+          </div>
+        </div>
+
+        <div class="myth-card">
+          <p class="label myth-label">Myth</p>
+          <h2>You need a teacher to learn something hard.</h2>
+          <button type="button" class="reveal-btn">Reveal the fact</button>
+          <div class="fact" hidden>
+            <p class="label fact-label">Fact</p>
+            <p>Many programmers, artists, and musicians are self-taught. Free tutorials, documentation, and forums make it easier than ever.</p>
+          </div>
+        </div>
+
+        <div class="myth-card">
+          <p class="label myth-label">Myth</p>
+          <h2>Nerds only care about technology.</h2>
+          <button type="button" class="reveal-btn">Reveal the fact</button>
+          <div class="fact" hidden>
+            <p class="label fact-label">Fact</p>
+            <p>You can nerd out about anything: history, cooking, sports stats, music, or plants. It is about passion, not the topic.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Nerdology | Lizbeth Sosa</p>
+      <p><a href="mailto:youremail@example.com">youremail@example.com</a></p>
+    </div>
+  </footer>
+
+  <script src="scripts/main.js"></script>
+</body>
+</html>

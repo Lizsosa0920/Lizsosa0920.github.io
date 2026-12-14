@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google Analytics (real ID added later) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-MYD28GZ8W1"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-MYD28GZ8W1');
+  </script>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Lizbeth Sosa">
+  <meta name="description" content="Contact Nerdology. Share your own nerd habits, ask a question, or suggest a topic for the research.">
+  <meta name="keywords" content="contact nerdology, share nerd habits, nerd research, Lizbeth Sosa">
+  <title>Nerdology | Contact</title>
+
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">&lt;/&gt;</span> Nerdology
+      </a>
+      <p class="tagline">The study of nerds and why their habits work.</p>
+
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="habits.html">The Habits</a></li>
+          <li><a href="myths.html">Myth vs. Fact</a></li>
+          <li><a href="profiles.html">Nerd Profiles</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main>
+    <div class="container">
+
+      <section class="page-title">
+        <h1>Contact</h1>
+        <p>Have a nerd habit that helps you learn? Share it with the research.</p>
+      </section>
+
+      <div class="contact-layout">
+
+        <!-- Contact form -->
+        <form id="contact-form" class="contact-form" action="#" method="post">
+          <fieldset>
+            <legend>About you</legend>
+
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="nerd-type">What kind of nerd are you?</label>
+            <select id="nerd-type" name="nerd-type">
+              <option value="">Choose one</option>
+              <option value="coder">The Coder</option>
+              <option value="bookworm">The Bookworm</option>
+              <option value="maker">The Maker</option>
+              <option value="gamer">The Gamer</option>
+              <option value="science">The Science Geek</option>
+              <option value="fandom">The Fandom Expert</option>
+            </select>
+          </fieldset>
+
+          <fieldset>
+            <legend>Your strongest habit</legend>
+            <div class="radio-group">
+              <label><input type="radio" name="habit" value="focus"> Deep Focus</label>
+              <label><input type="radio" name="habit" value="learning"> Self-Directed Learning</label>
+              <label><input type="radio" name="habit" value="tinkering"> Tinkering</label>
+              <label><input type="radio" name="habit" value="community"> Community</label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Your message</legend>
+            <label for="message">How does this habit help you learn?</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+
+            <label class="checkbox">
+              <input type="checkbox" name="updates"> Send me updates when new research is posted
+            </label>
+          </fieldset>
+
+          <button type="submit" class="btn">Send Message</button>
+
+          <!-- Thank-you message (shown by JavaScript) -->
+          <p id="form-message" class="form-message" hidden></p>
+        </form>
+
+        <!-- Contact info -->
+        <aside class="contact-info">
+          <h2>Get in Touch</h2>
+          <p><strong>Email</strong><br>
+            <a href="mailto:youremail@example.com">youremail@example.com</a></p>
+          <p><strong>Location</strong><br>
+            Utah State University, Logan, UT</p>
+          <p><strong>Follow</strong><br>
+            <a href="https://github.com/yourusername" target="_blank" rel="noopener">GitHub</a><br>
+            <a href="https://www.linkedin.com/in/yourprofile" target="_blank" rel="noopener">LinkedIn</a></p>
+        </aside>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Nerdology | Lizbeth Sosa</p>
+      <p><a href="mailto:youremail@example.com">youremail@example.com</a></p>
+    </div>
+  </footer>
+
+  <script src="scripts/main.js"></script>
+</body>
+</html>
